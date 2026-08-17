@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Change Div Color</title>
+  <style>
+    body, html {
+      height: 100%;
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    #container {
+      text-align: center;
+    }
+    #colorDiv {
+      width: 200px;
+      height: 200px;
+      background-color: lightblue;
+      margin-bottom: 20px;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+    }
+  </style>
+</head>
+<body>
+
+<div id="container">
+  <div id="colorDiv"></div>
+  <button onclick="changeColor()">Change Color</button>
+</div>
+
+<script>
+  function changeColor() {
+    const colorDiv = document.getElementById('colorDiv');
+    const colors = ['red', 'green', 'blue', 'yellow', 'purple', 'orange'];
+    const randomColor = colors[Math.floor(Math.random() * colors.length)];
+    colorDiv.style.backgroundColor = randomColor;
+  }
+</script>
+
+</body>
+</html>

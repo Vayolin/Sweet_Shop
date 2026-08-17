@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order</title>
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            const body = document.body;
+            body.style.backgroundColor = "#f59c17"; // Background color for the body
+
+            const centerDiv = document.createElement('center');
+            body.appendChild(centerDiv);
+
+            const orderDiv = document.createElement("div");
+            orderDiv.className = "order";
+            orderDiv.style.padding = "20px";
+            orderDiv.style.borderRadius = "10px";
+            orderDiv.style.backgroundColor = "#f59c17";
+            centerDiv.appendChild(orderDiv);
+
+            const h1 = document.createElement("h1");
+            h1.innerHTML = '<span>Order</span> Now';
+            orderDiv.appendChild(h1);
+
+            const orderMainDiv = document.createElement("div");
+            orderMainDiv.className = "order_main";
+            orderMainDiv.style.backgroundColor = "#fff";
+            orderMainDiv.style.padding = "20px";
+            orderMainDiv.style.width = "300px";
+            orderMainDiv.style.borderRadius = "10px";
+            orderMainDiv.style.boxShadow = "0 4px 8px rgba(0, 0, 0, 0.1)";
+            orderDiv.appendChild(orderMainDiv);
+
+            const form = document.createElement("form");
+            form.action = "#";
+            form.style.border = "2px solid black";
+            form.style.width = "250px";
+            orderMainDiv.appendChild(form);
+
+            const orderImageDiv = document.createElement("div");
+            orderImageDiv.className = "order_image";
+            form.appendChild(orderImageDiv);
+
+            const img = document.createElement("img");
+            img.src = "orange.jpeg";
+            img.style.width = "300px";
+            img.style.height = "auto";
+            img.style.maxWidth = "100%";
+            orderImageDiv.appendChild(img);
+
+            const fields = [
+                { label: "Name", type: "text", placeholder: "Your name" },
+                { label: "Email", type: "email", placeholder: "Your email" },
+                { label: "Number", type: "tel", placeholder: "Your number" },
+                { label: "How Many", type: "number", placeholder: "How many orders" },
+                { label: "Your Order", type: "text", placeholder: "Food name" },
+                { label: "Address", type: "text", placeholder: "Your address" }
+            ];
+
+            fields.forEach(field => {
+                const inputDiv = document.createElement("div");
+                inputDiv.className = "input";
+                form.appendChild(inputDiv);
+
+                const label = document.createElement("p");
+                label.innerText = field.label;
+                inputDiv.appendChild(label);
+
+                const input = document.createElement("input");
+                input.type = field.type;
+                input.placeholder = field.placeholder;
+                inputDiv.appendChild(input);
+            });
+
+            const orderButton = document.createElement("a");
+            orderButton.href = "v.html";
+            orderButton.className = "order_btn";
+            orderButton.innerText = "Order Now";
+            orderButton.style.display = "inline-block";
+            orderButton.style.backgroundColor = "#ff9900";
+            orderButton.style.color = "white";
+            orderButton.style.padding = "10px 20px";
+            orderButton.style.textDecoration = "none";
+            orderButton.style.borderRadius = "5px";
+            orderButton.style.marginTop = "20px";
+
+            orderButton.addEventListener("mouseover", function() {
+                orderButton.style.backgroundColor = "#cc7a00"; // Darker on hover
+            });
+
+            orderButton.addEventListener("mouseout", function() {
+                orderButton.style.backgroundColor = "#ff9900"; // Restore original color
+            });
+
+            form.appendChild(orderButton);
+        });
+    </script>
+</head>
+<body>
+</body>
+</html>

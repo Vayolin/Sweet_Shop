@@ -1,0 +1,31 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Order Confirmation</title>
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            const body = document.body;
+            body.style.textAlign = "center"; // Center the text
+            body.style.fontFamily = "Arial, sans-serif"; // Set a font
+            body.style.backgroundColor = "#f0f8ff"; // Set a background color
+
+            const heading = document.createElement("h1");
+            heading.innerText = "YOUR ORDER CONFIRMED SUCCESSFULLY";
+            heading.style.color = "#4CAF50"; // Green color for heading
+            heading.style.fontSize = "36px"; // Larger font size
+            heading.style.marginTop = "50px"; // Add some margin at the top
+            body.appendChild(heading);
+
+            const subheading = document.createElement("h3");
+            subheading.innerText = "THANK YOU FOR ORDERING";
+            subheading.style.color = "#555"; // Gray color for subheading
+            subheading.style.fontSize = "24px"; // Medium font size
+            subheading.style.marginTop = "20px"; // Add margin between heading and subheading
+            body.appendChild(subheading);
+        });
+    </script>
+</head>
+<body>
+</body>
+</html>
